@@ -65,7 +65,7 @@ In questo tema rientra tutto ciò che concerne il settore dell’energia e dell�
 
 In questo tema rientra tutto ciò che riguarda l’ambiente (rifiuti, consumo del suolo, oceani, ecc.) e il clima/meteo.
 
-* [ISPRA](http://dati.isprambiente.it/id/catalogue/): I Linked Open Data dell’Istituto Superiore per la Protezione e la Ricerca Ambientale.
+* [ISPRA](https://dati.isprambiente.it/ld/catalog/html): I Linked Open Data dell’Istituto Superiore per la Protezione e la Ricerca Ambientale.
   * CdS - Il consumo di suolo in Italia
   * [MAIS](http://www.sinanet.isprambiente.it/it/sia-ispra/download-mais/mosaicature-nazionali-ispra-pericolosita-frane-alluvioni) - Mosaicature Nazionali ISPRA pericolosità frane alluvioni
   * ReNDiS - Il Repertorio Nazionale degli interventi per la Difesa del Suolo
