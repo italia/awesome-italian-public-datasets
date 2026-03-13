@@ -170,6 +170,7 @@ Struttura di missione per il coordinamento e l'impulso nell'attuazione degli int
 | [Open Dormire](https://www.fabiodisconzi.com/open-dormire/index.html) | Gli opendata a servizio del turismo: trova un alloggio. | Varie fonti Open Gov Data | |
 | [OpenParlamento](https://parlamento18.openpolis.it) | Informati, monitorati e intervieni neil lavori del Parlamento Italiano. | Dati dai [siti Camera e Senato](https://parlamento18.openpolis.it/faq#8) | |
 | [Terremoto Centro Italia](https://terremotocentroitalia.info/about/) | progetto nato per condividere informazioni utili e verificate sugli eventi sismici che hanno coinvolto il centro Italia durante il 2016 e il 2017 | [OSM, Mapillary, Flickr - Open Community Data](https://github.com/emergenzeHack/terremotocentro/wiki/001-Come-%C3%A8-fatto-TerremotoCentroItalia) | [Open Community Data](https://terremotocentroitalia.info/opendata/) |
+| [Visura API](https://github.com/zornade/visura-api) | REST API per l'estrazione automatizzata di visure catastali dal portale SISTER dell'Agenzia delle Entrate, tramite automazione browser con autenticazione SPID. | Dati catastali da [SISTER - Agenzia delle Entrate](https://sister.agenziaentrate.gov.it/) | |
 
 
 
