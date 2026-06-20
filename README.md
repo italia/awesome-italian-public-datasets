@@ -105,6 +105,8 @@ In questo tema rientra tutto ciò che riguarda le strade urbane e i numeri civic
 
 * [Estratti OpenStreetMap](https://osmit-estratti.wmcloud.org/): In questo sito web sono a disposizione per il download libero e gratuito estratti del database OpenStreetMap ritagliati per Regione e Comune italiani. I dati sono aggiornati quotidianamente per tutti i formati disponibili.
 
+* [Comuni Italiani ISTAT (JSON)](https://github.com/tutor-sicurezza/comuni-italiani-istat): Dataset JSON dei principali comuni italiani con codice ISTAT, regione, provincia (sigla), CAP, fascia di popolazione e area geografica. Licenza CC-BY 4.0.
+
 ### Popolazione e società
 
 In questo tema rientra tutto ciò che concerne lo sviluppo della società, le condizioni della società, la cittadinanza, la demografia, il welfare.
