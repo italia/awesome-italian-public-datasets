@@ -105,6 +105,8 @@ In questo tema rientra tutto ciò che riguarda le strade urbane e i numeri civic
 
 * [Estratti OpenStreetMap](https://osmit-estratti.wmcloud.org/): In questo sito web sono a disposizione per il download libero e gratuito estratti del database OpenStreetMap ritagliati per Regione e Comune italiani. I dati sono aggiornati quotidianamente per tutti i formati disponibili.
 
+* [Italian Province / Regioni Dataset](https://github.com/tutor-sicurezza/italian-province-regioni-dataset): 110 province italiane con regione, sigla, codici ATECO prevalenti e contesto economico. JSON + TypeScript types.
+
 ### Popolazione e società
 
 In questo tema rientra tutto ciò che concerne lo sviluppo della società, le condizioni della società, la cittadinanza, la demografia, il welfare.
