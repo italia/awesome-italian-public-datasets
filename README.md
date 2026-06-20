@@ -31,6 +31,8 @@ In questo tema rientra tutto ciò che riguarda il settore agricoltura, pesca, po
 
 In questo tema rientra tutto ciò che riguarda la tassazione, l’industria, il manifatturiero, il bilancio dello stato, la crescita economica, il commercio.
 
+* [Italian ATECO Database](https://github.com/tutor-sicurezza/italian-ateco-database): Codici ATECO 2007 italiani con classificazione del livello di rischio per la sicurezza sul lavoro (D.Lgs 81/08, Accordo Stato-Regioni). Dataset JSON con TypeScript types, licenza MIT.
+
 ### Istruzione cultura e sport
 
 In questo tema rientra tutto ciò che riguarda la cultura, il turismo, l’istruzione e le attività sportive, eventi culturali e locali.
