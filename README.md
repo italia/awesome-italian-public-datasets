@@ -170,6 +170,7 @@ Struttura di missione per il coordinamento e l'impulso nell'attuazione degli int
 | [Open Dormire](https://www.fabiodisconzi.com/open-dormire/index.html) | Gli opendata a servizio del turismo: trova un alloggio. | Varie fonti Open Gov Data | |
 | [OpenParlamento](https://parlamento18.openpolis.it) | Informati, monitorati e intervieni neil lavori del Parlamento Italiano. | Dati dai [siti Camera e Senato](https://parlamento18.openpolis.it/faq#8) | |
 | [Terremoto Centro Italia](https://terremotocentroitalia.info/about/) | progetto nato per condividere informazioni utili e verificate sugli eventi sismici che hanno coinvolto il centro Italia durante il 2016 e il 2017 | [OSM, Mapillary, Flickr - Open Community Data](https://github.com/emergenzeHack/terremotocentro/wiki/001-Come-%C3%A8-fatto-TerremotoCentroItalia) | [Open Community Data](https://terremotocentroitalia.info/opendata/) |
+| [Zornade](https://zornade.com/data-downloads) | Aggrega 15+ fonti dati pubbliche italiane (catasto, rischio idrogeologico ISPRA, quotazioni OMI, demografia ISTAT) in un profilo unico per ciascuna delle 85 milioni di particelle catastali italiane, distribuito come piattaforma web gratuita e API REST. | Dati da [Agenzia delle Entrate](https://www.agenziaentrate.gov.it), [ISPRA](http://dati.isprambiente.it/id/catalogue/), OMI, ISTAT | [Zone CAP Sub-comunali Italia](https://zornade.com/data-downloads), [Popolazione Italia Alta Risoluzione](https://zornade.com/blog/popolazione-italia-alta-risoluzione-30-metri) |
 
 
 
