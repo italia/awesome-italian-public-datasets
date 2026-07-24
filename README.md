@@ -50,7 +50,12 @@ In questo tema rientra tutto ciò che riguarda la cultura, il turismo, l’istru
      * Edilizia scolastica
      * Sistema nazionale di valutazione
   * [Scuola Secondaria](http://ustat.miur.it/)
-  * [Ambito PON](http://dati.istruzione.it/opendata/opendata/catalogo/#PON) 
+  * [Ambito PON](http://dati.istruzione.it/opendata/opendata/catalogo/#PON)
+ 
+* **Risorse e App per l'apprendimento e la lettura:**
+  * [Ti App](https://thuisitaliaans.com/app-ti): A comprehensive Italian learning course from A1 to C2 with CEFR paths, a 4,000+ word dictionary, and graded classic novels, supporting 14 languages: English, Italian, Dutch, French, Spanish, German, Portuguese, Romanian, Arabic, Chinese, Albanian, Bengali, Tigrinya, and Ukrainian.
+ 
+  * [Thuis Italiaans Books](https://thuisitaliaans.com/books): Italian classic novels and themed cultural books rewritten and graded for every proficiency level (A1-C2) with integrated dictionaries.
 
 ### Energia 
 In questo tema rientra tutto ciò che concerne il settore dell’energia e dell’estrazione mineraria.
