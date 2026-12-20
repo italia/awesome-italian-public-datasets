@@ -129,6 +129,8 @@ In questo tema rientra tutto ciò che riguarda le politiche di governo, gli affa
 
 * [Agenzia Demanio](https://dati.agenziademanio.it/#/opendata): Banca dati degli immobili di proprietà statale. 
 
+* [ANAC - Open data](https://dati.anticorruzione.it/opendata): Banca dati nazionale dei contratti pubblici dell'Autorità Nazionale Anticorruzione, con bandi, lotti (CIG), aggiudicazioni, ribassi e partecipanti. Licenza CC BY-SA 4.0.
+
 * [Banca dati Servizio Contratti Pubblici - SCP - Ministero trasporti](http://dati.mit.gov.it/catalog/dataset/scp): Il Dataset contiene gli avvisi, i bandi e gli esiti di gara in formato aperto raccolti dalla Banca dati SCP - Servizio Contratti Pubblici gestita dalla Direzione Generale per la regolazione e i contratti pubblici del Ministero delle Infrastrutture e Trasporti. 
 
 * [Catasto rifiuti](http://www.catasto-rifiuti.isprambiente.it): Il Centro Nazionale per il ciclo dei rifiuti di ISPRA effettua annualmente il monitoraggio dei costi sostenuti dai comuni per la gestione dei rifiuti urbani e assimilati. Tali dati sono pubblicati nel Rapporto annuale sui Rifiuti Urbani.
